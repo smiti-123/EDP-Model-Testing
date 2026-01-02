@@ -1,0 +1,5 @@
+google-cloud-storage
+google-cloud-aiplatform
+pypdf
+numpy
+scikit-learn
